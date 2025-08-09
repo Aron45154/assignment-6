@@ -1,0 +1,11 @@
+/* styles/History.module.css */
+.historyListItem {
+  cursor: pointer;
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+}
+.historyListItem span {
+  margin-right: .5rem;
+  white-space: nowrap;
+}
